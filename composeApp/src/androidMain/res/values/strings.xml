@@ -1,3 +1,42 @@
 <resources>
     <string name="app_name">Movie-App</string>
+
+    <!-- Common -->
+    <string name="unknown">Unknown</string>
+    <string name="retry">Retry</string>
+    <string name="go_back">Go Back</string>
+    <string name="back">Back</string>
+    <string name="unknown_error">Unknown error</string>
+
+    <!-- Home -->
+    <string name="section_trending">Trending Now</string>
+    <string name="section_browse_all">Browse All</string>
+
+    <!-- Search -->
+    <string name="search_placeholder">Search movies…</string>
+    <string name="search_content_description">Search</string>
+    <string name="search_idle_message">Search for your favorite movies</string>
+    <string name="search_empty_message">No movies found for \"%s\"</string>
+    <string name="search_failed">Search failed</string>
+
+    <!-- Detail -->
+    <string name="overview">Overview</string>
+    <string name="posters">Posters</string>
+    <string name="movie_poster">Movie poster</string>
+    <string name="movie_backdrop">Movie backdrop</string>
+    <string name="backdrop_for">Backdrop for %s</string>
+    <string name="movie_not_found">Movie not found</string>
+    <string name="release_prefix">Release: %s</string>
+    <string name="na">N/A</string>
+
+    <!-- Profile -->
+    <string name="profile">Profile</string>
+    <string name="profile_name">Movie Enthusiast</string>
+    <string name="profile_coming_soon">Your profile is coming soon!</string>
+    <string name="profile_description">Favorites, watchlist, and settings will live here.</string>
+
+    <!-- Bottom Nav -->
+    <string name="nav_home">Home</string>
+    <string name="nav_search">Search</string>
+    <string name="nav_profile">Profile</string>
 </resources>

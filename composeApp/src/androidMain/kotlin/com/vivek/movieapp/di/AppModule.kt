@@ -5,6 +5,7 @@ import com.vivek.movieapp.data.MovieRepository
 import com.vivek.movieapp.data.MoviesApi
 import com.vivek.movieapp.ui.detail.MovieDetailViewModel
 import com.vivek.movieapp.ui.list.MovieListViewModel
+import com.vivek.movieapp.ui.search.SearchViewModel
 import kotlinx.serialization.json.Json
 import okhttp3.Dns
 import okhttp3.Interceptor
@@ -62,6 +63,7 @@ val appModule = module {
     single { MovieRepository(get()) }
 
     viewModel { MovieListViewModel(get()) }
+    viewModel { SearchViewModel(get()) }
     viewModel { (movieId: Int) -> MovieDetailViewModel(movieId, get()) }
 }
 
